@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>زهور الشراع للمقاولات</title>
+  <style>
+    :root {
+      --primary: #0f2942;
+      --accent: #d97706;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), #1e40af);
+      color: #fff;
+      padding: 48px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 30px;
+    }
+    header p {
+      margin: 0 auto 20px;
+      max-width: 650px;
+      color: #e2e8f0;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 960px;
+      margin: 30px auto;
+      padding: 0 16px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-top: 16px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+      border-top: 4px solid var(--accent);
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      color: var(--primary);
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .contact-box {
+      margin-top: 28px;
+      background: var(--card);
+      padding: 22px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    }
+    footer {
+      text-align: center;
+      padding: 22px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>زهور الشراع للمقاولات</h1>
+    <p>تنفيذ أعمال البناء والتشطيبات والأعمال الإنشائية بجودة عالية والتزام كامل بالمواعيد ومعايير السلامة.</p>
+    <a class="btn" href="#services">تصفح الخدمات</a>
+  </header>
+
+  <main class="container" id="services">
+    <h2>خدماتنا</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>أعمال البناء والإنشاءات</h3>
+        <p>تنفيذ المشاريع السكنية والتجارية وفق المخططات الهندسية المعتمدة.</p>
+      </div>
+      <div class="card">
+        <h3>التشطيبات والديكور</h3>
+        <p>أعمال اللياسة والدهانات والأرضيات والواجهات بتشطيب متقن.</p>
+      </div>
+      <div class="card">
+        <h3>الصيانة والترميم</h3>
+        <p>متابعة وصيانة المباني وتجديد المنشآت بكفاءة واستدامة.</p>
+      </div>
+    </div>
+
+    <div class="contact-box">
+      <h3>تواصل معنا</h3>
+      <p>للاستفسارات وطلب عروض الأسعار أو معاينة المواقع، تواصل معنا مباشرة.</p>
+      <p><strong>البريد الإلكتروني:</strong> info@example.com | <strong>الهاتف:</strong> 0500000000</p>
+    </div>
+  </main>
+
+  <footer>
+    جميع الحقوق محفوظة © زهور الشراع للمقاولات
+  </footer>
+</body>
+</html>
